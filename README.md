@@ -7,7 +7,7 @@ There is no backend. The app runs entirely in the browser and calls OpenRouter d
 ## Features
 
 ### Titles
-Generate 1 to 30 scroll-stopping hook titles from a short brief (product, audience, pain points, selling points). Copy a single title or all of them at once.
+Generate 1 to 5 scroll-stopping hook titles from a short brief (product, audience, pain points, selling points). Copy a single title or all of them at once.
 
 ### Scripts
 Generate a 45 to 60 second script as a structured table with three columns: speaker, dialogue or action, and visual / subtitle / sound cues.
@@ -25,7 +25,7 @@ Generate a 45 to 60 second script as a structured table with three columns: spea
   - Common Belief → Contradict → Stay → Why
   - Better Way → Best Way → Rehook → Watching
   - Don't Work → Unless → Stay → How
-- **Export.** Copy as a tab-separated table (pastes cleanly into Google Sheets, Excel, Docs and Notion) or as plain text.
+- **Export.** Copy as a tab-separated table (pastes cleanly into Google Sheets and Excel) or as plain text.
 
 ### SEO & Metadata
 Turn a script into a Facebook title, description and hashtag set. Send a script straight from the Scripts tab with one click, or paste your own.
